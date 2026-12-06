@@ -47,8 +47,8 @@ oci os ns get
 ```bash
 python oci_log_export.py \
   --log-ocid "ocid1.log.oc1..YOUR_LOG_OCID" \
-  --compartment-ocid "ocid1.compartment.oc1..YOUR_COMPARTMENT_OCID" \
   --log-group-ocid "ocid1.loggroup.oc1..YOUR_LOG_GROUP_OCID" \
+  --compartment-ocid "ocid1.compartment.oc1..YOUR_COMPARTMENT_OCID" \
   --start "2026-12-01T00:00:00Z" \
   --end "2026-12-06T00:00:00Z" \
   --output "logs_export.json"
@@ -61,8 +61,8 @@ python oci_log_export.py \
 | Parameter | Description | Example |
 |---|---|---|
 | `--log-ocid` | OCID of the specific log to export. Copy it from the log's details page, not the log group. | `ocid1.log.oc1.me-jeddah-1.…` |
-| `--compartment-ocid` | OCID of the compartment that contains the log group. | `ocid1.compartment.oc1..…` |
 | `--log-group-ocid` | OCID of the log group that contains the log. | `ocid1.loggroup.oc1.me-jeddah-1.…` |
+| `--compartment-ocid` | OCID of the compartment that contains the log group. | `ocid1.compartment.oc1..…` |
 | `--start` | Start of the time window in ISO 8601 format, in UTC. A timestamp without a zone is treated as UTC. | `2026-12-01T00:00:00Z` |
 | `--end` | End of the time window, same format as `--start`. Must be later than `--start`. | `2026-12-06T00:00:00Z` |
 
