@@ -29,6 +29,19 @@ The Logging Search page in the Console is good for looking at a few events. It i
 - The OCI Python SDK: `pip install -r requirements.txt`
 - An OCI config file at `~/.oci/config`
 
+## Installation
+
+ - Install requirements 
+```bash
+pip install -r requirements.txt
+```
+ - Create API Key on OCI from https://cloud.oracle.com/identity/domains/my-profile/auth-tokens
+ - Download API Key & Create ~/.oci/config 
+ - Verify OCI connection
+```bash
+oci os ns get
+```
+
 ## Usage
 
 ```bash
